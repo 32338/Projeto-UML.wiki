@@ -6,6 +6,7 @@ O nosso sistema utiliza-se de lojas de pizza  que não teriam nenhum espaço de 
 
 # Documentação
 [Documentos](https://github.com/32338/Projeto-UML/blob/Docs/docs/index.md)
+[Kanban](https://trello.com/invite/b/LFvQlR5g/ATTI28e295f643c993660a8ccda3db2342feACBC7E18/kanban)
 
 # Releases
-### Deverá ser publicado um release ao término de cada entrega do projeto.
+### 05/10/2023
