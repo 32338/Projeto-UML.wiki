@@ -5,5 +5,6 @@
 
 # Documentação
 [Documentos](https://github.com/32338/Projeto-UML/blob/Docs/docs/index.md)
-Releases
+
+# Releases
 Deverá ser publicado um release ao término de cada entrega do projeto.
